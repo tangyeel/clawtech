@@ -1,0 +1,149 @@
+.vault-container {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  padding-bottom: 2rem;
+}
+
+/* Upload Section */
+.upload-section {
+  padding: 2rem;
+  text-align: center;
+}
+
+.upload-dashed-area {
+  border: 2px dashed rgba(255,255,255,0.1);
+  border-radius: calc(var(--radius-xl) - 1rem);
+  padding: 4rem 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: all 0.2s ease;
+}
+
+.upload-dashed-area:hover {
+  border-color: var(--accent-green);
+  background: rgba(106, 253, 178, 0.02);
+}
+
+.upload-icon-wrapper {
+  width: 80px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(106, 253, 178, 0.1);
+  margin-bottom: 1.5rem;
+  color: var(--accent-green);
+}
+
+.pulse-glow-green {
+  box-shadow: 0 0 30px rgba(106, 253, 178, 0.2);
+}
+
+.upload-dashed-area h2 {
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+/* Vault Grid */
+.vault-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.vault-card {
+  padding: 1.5rem;
+  border: 1px solid rgba(255,255,255,0.03);
+  transition: transform 0.2s ease;
+}
+
+.vault-card:hover {
+  transform: translateY(-4px);
+  background: rgba(44, 43, 51, 0.8);
+}
+
+.vault-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 1rem;
+}
+
+.file-icon-wrapper {
+  width: 48px;
+  height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon-btn-small {
+  background: transparent;
+  border: none;
+  color: var(--text-tertiary);
+  cursor: pointer;
+  padding: 0.5rem;
+}
+
+.icon-btn-small:hover {
+  background: rgba(255,255,255,0.1);
+  color: var(--text-primary);
+}
+
+.file-name {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+  word-break: break-all;
+}
+
+.file-meta {
+  font-size: 0.85rem;
+  display: block;
+  margin-bottom: 1.5rem;
+}
+
+.hash-block {
+  background: rgba(0,0,0,0.3);
+  padding: 0.75rem;
+  border-radius: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 1.5rem;
+  font-family: monospace;
+  color: var(--text-tertiary);
+}
+
+.hash-icon {
+  color: var(--text-primary);
+  opacity: 0.5;
+}
+
+.vault-card-footer {
+  display: flex;
+  align-items: center;
+}
+
+.status-badge {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.5rem 1rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.status-badge.verified {
+  background: rgba(106, 253, 178, 0.1);
+  color: var(--accent-green);
+}
+
+.status-badge.pending {
+  background: rgba(248, 228, 95, 0.1);
+  color: var(--accent-yellow);
+}

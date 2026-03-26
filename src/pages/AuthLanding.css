@@ -1,0 +1,148 @@
+/* Role Cards */
+.role-card {
+  width: 360px;
+  padding: 2.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  border: 1px solid rgba(255,255,255,0.03);
+  cursor: pointer;
+}
+
+.role-icon-header {
+  width: 64px;
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 0.5rem;
+}
+
+.role-content h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin-bottom: 0.75rem;
+  color: var(--text-primary);
+}
+
+.auth-action-btn {
+  width: 100%;
+  padding: 1rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 600;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--text-primary);
+  transition: all 0.3s;
+}
+
+.survivor-btn { border-color: var(--accent-green); color: var(--accent-green); }
+.counsel-btn { border-color: var(--accent-lavender); color: var(--accent-lavender); }
+.agency-btn { border-color: var(--accent-yellow); color: var(--accent-yellow); }
+
+.role-card:hover .survivor-btn { background: var(--accent-green); color: #000; }
+.role-card:hover .counsel-btn { background: var(--accent-lavender); color: #000; }
+.role-card:hover .agency-btn { background: var(--accent-yellow); color: #000; }
+
+
+/* Authentication Forms */
+.auth-form-container {
+  max-width: 480px;
+  width: 100%;
+  padding: 2.5rem;
+  border-radius: var(--radius-xl);
+}
+
+.auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.input-group label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-tertiary);
+}
+
+.input-with-icon {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-icon {
+  position: absolute;
+  left: 1rem;
+  color: var(--text-tertiary);
+}
+
+.glass-input {
+  width: 100%;
+  background: rgba(0,0,0,0.4);
+  border: 1px solid rgba(255,255,255,0.1);
+  color: #fff;
+  padding: 0.8rem 1rem 0.8rem 3rem;
+  font-family: inherit;
+  font-size: 0.95rem;
+  transition: border 0.3s, box-shadow 0.3s;
+}
+
+.glass-input:focus {
+  outline: none;
+  border-color: rgba(255,255,255,0.3);
+  box-shadow: 0 0 0 2px rgba(255,255,255,0.05);
+}
+
+.auth-submit-btn {
+  width: 100%;
+  padding: 1rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+  border: none;
+  cursor: pointer;
+  transition: filter 0.2s;
+}
+
+.auth-submit-btn:hover { filter: brightness(1.2); }
+
+.survivor-gradient { background: linear-gradient(135deg, var(--accent-green), #2a8b5e); color: #000; }
+.counsel-gradient { background: linear-gradient(135deg, #a78bfa, var(--accent-pink)); color: #fff; }
+.agency-gradient { background: linear-gradient(135deg, #d4a373, var(--accent-yellow)); color: #000; }
+
+.btn-text-only {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.auth-tabs {
+  display: flex;
+}
+.auth-tabs .toggle-btn {
+  background: transparent;
+  border: none;
+  color: var(--text-tertiary);
+  padding: 0.5rem 1rem;
+  border-radius: var(--radius-full);
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.auth-tabs .toggle-btn.active {
+  background: rgba(255,255,255,0.1);
+  color: var(--text-primary);
+}

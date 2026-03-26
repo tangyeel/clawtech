@@ -1,0 +1,159 @@
+.share-container {
+  display: flex;
+  flex-direction: column;
+  gap: 3rem;
+  padding-bottom: 2rem;
+}
+
+/* Generate Section */
+.generate-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  padding: 3rem;
+  gap: 4rem;
+  background: linear-gradient(135deg, rgba(44,43,51,0.6) 0%, rgba(30,30,38,0.9) 100%);
+}
+
+.generate-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.generate-text h2 {
+  font-size: 2.2rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  letter-spacing: -0.02em;
+}
+
+.generate-text p {
+  font-size: 1.1rem;
+  max-width: 90%;
+}
+
+.generate-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.form-group label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-tertiary);
+  margin-left: 1rem;
+}
+
+.dark-input {
+  background: rgba(0,0,0,0.3);
+  border: 1px solid rgba(255,255,255,0.05);
+  color: var(--text-primary);
+  padding: 1rem 1.5rem;
+  font-size: 1rem;
+  appearance: none;
+  font-family: inherit;
+  transition: all 0.2s;
+}
+
+.dark-input:focus {
+  outline: none;
+  background: rgba(0,0,0,0.5);
+  border-color: var(--accent-lavender);
+}
+
+/* Share Grid */
+.share-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+.share-card {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  transition: transform 0.2s;
+}
+
+.share-card:hover {
+  transform: translateY(-4px);
+}
+
+.share-card.expired {
+  opacity: 0.6;
+}
+.share-card.expired:hover {
+  transform: none;
+}
+
+.share-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.recipient-role {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--accent-lavender);
+  font-weight: 700;
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.recipient-info h3 {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.status-badge.live {
+  background: rgba(106, 253, 178, 0.1);
+  color: var(--accent-green);
+}
+
+.status-badge.revoked {
+  background: rgba(255, 113, 108, 0.1);
+  color: #ff716c;
+}
+
+.share-details {
+  background: rgba(0,0,0,0.2);
+  border-radius: 1rem;
+  padding: 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.detail-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+.code-text {
+  font-family: monospace;
+  background: rgba(0,0,0,0.3);
+  padding: 0.2rem 0.6rem;
+  border-radius: 0.4rem;
+}
+
+.share-card-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: auto;
+}
+
+.share-card-actions .btn-secondary {
+  flex: 1;
+}
